@@ -216,18 +216,6 @@ ELEVENLABS_API_KEY
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots of:
-
-- Dashboard
-- AI Chat
-- 3D Brain Viewer
-- Voice Assistant
-- Login Page
-
----
-
 # 🚧 Future Improvements
 
 - MRI Scan Upload
@@ -278,11 +266,6 @@ https://github.com/TusharThakryan
 Repository:
 https://github.com/TusharThakryan/NeuroVed-AI
 
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
 
 ---
 
