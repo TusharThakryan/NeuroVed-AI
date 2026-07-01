@@ -1,135 +1,291 @@
-# DashDash - AI Doctor Dashboard with 3D Brain Segmentation
+# 🧠 NeuroVed-AI
 
-An advanced medical dashboard combining AI assistance, 3D brain visualization, and medical diagnosis tools.
+An AI-powered healthcare platform that combines intelligent medical assistance, 3D brain visualization, and modern web technologies to provide an interactive diagnostic experience.
 
-## Project Structure
+NeuroVed-AI integrates Large Language Models, voice interaction, and 3D brain segmentation into a single platform for medical education, research, and healthcare applications.
 
-- `frontend/` - Next.js web application with Clerk authentication
-- `backend/` - Python Flask API server
-  - `3d_segmentation_model/` - Browser-based 3D segmentation viewer
-- `Ai_Doctor/` - AI-powered medical assistant service using Gradio, Groq, and ElevenLabs
+---
 
-## Prerequisites
+## ✨ Features
 
-- Node.js >= 18
-- Python >= 3.12
-- Docker and Docker Compose (recommended)
-- FFmpeg (for audio processing)
+- 🤖 AI Medical Assistant powered by Groq LLM
+- 🧠 Interactive 3D Brain Segmentation & Visualization
+- 🎤 Voice-enabled Doctor using ElevenLabs
+- 💬 Intelligent Medical Chat Interface
+- 📊 Modern Healthcare Dashboard
+- 🔐 Secure Authentication with Clerk
+- ⚡ High-performance Flask Backend API
+- 🌐 Responsive Next.js Frontend
 
-## Quick Start with Docker
+---
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/rdxpt/dashdash.git
-   cd dashdash
-   ```
+## 🏗️ Project Architecture
 
-2. Set up environment variables:
-   ```bash
-   cp .env.example .env
-   # Edit .env with your API keys and configuration
-   ```
+```
+NeuroVed-AI
+│
+├── frontend/                    # Next.js Frontend
+│
+├── backend/                     # Flask Backend
+│   └── 3d_segmentation_model/   # Interactive 3D Brain Viewer
+│
+└── Ai_Doctor/                   # AI Medical Assistant
+```
 
-3. Start all services:
-   ```bash
-   npm run dev
-   ```
+---
 
-The following services will be available:
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:5000
-- AI Service: http://localhost:7860
-- 3D Model Viewer: http://localhost:3001
+## 🛠️ Tech Stack
 
-## Development Without Docker
+### Frontend
 
-1. Frontend:
-   ```bash
-   cd frontend
-   npm install
-   npm run dev
-   ```
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Clerk Authentication
 
-2. Backend:
-   ```bash
-   cd backend
-   python -m venv venv
-   source venv/bin/activate  # or `venv\Scripts\activate` on Windows
-   pip install -r requirements.txt
-   flask run
-   ```
+### Backend
 
-3. AI Service:
-   ```bash
-   cd Ai_Doctor
-   python -m venv venv
-   source venv/bin/activate  # or `venv\Scripts\activate` on Windows
-   pip install -r requirements.txt
-   python run_gradio_server.py
-   ```
+- Python
+- Flask
+- REST APIs
 
-4. 3D Model Viewer:
-   ```bash
-   cd backend/3d_segmentation_model
-   npm install
-   npm run dev
-   ```
+### Artificial Intelligence
 
-## Available Scripts
+- Groq LLM
+- Gradio
+- ElevenLabs
+- Medical Image Processing
 
-- `npm run dev` - Start all services with Docker Compose
-- `npm run dev:frontend` - Start only the frontend
-- `npm run dev:3d-model` - Start only the 3D model viewer
-- `npm run dev:ai` - Start only the AI service
-- `npm run build` - Build all services
-- `npm run test` - Run all tests
-- `npm run lint` - Run linting
-- `npm run clean` - Clean build artifacts and dependencies
+### 3D Visualization
 
-## Environment Variables
+- Three.js
+- WebGL
+- Browser-based 3D Brain Viewer
 
-The following environment variables need to be set in your `.env` file:
+---
 
-1. Frontend (Next.js):
-   - `NEXT_PUBLIC_API_URL` - Backend API URL
-   - `NEXT_PUBLIC_AI_SERVICE_URL` - AI Service URL
-   - `NEXT_PUBLIC_3D_MODEL_URL` - 3D Model Viewer URL
-   - Clerk authentication keys
+## 📋 Prerequisites
 
-2. AI Doctor:
-   - `GROQ_API_KEY` - Your Groq API key
-   - `ELEVENLABS_API_KEY` - Your ElevenLabs API key
+Before running the project, install:
 
-See `.env.example` for a complete list of required variables.
+- Node.js (v18 or later)
+- Python (v3.12 or later)
+- Docker & Docker Compose (Optional)
+- FFmpeg
 
-## Troubleshooting
+---
 
-- If you encounter port conflicts, check that no other applications are using ports 3000, 3001, 5000, or 7860
-- For microphone issues with the AI Doctor, ensure your browser has permission to access the microphone
-- If FFmpeg is not installed, follow the installation instructions for your operating system
-- Docker issues:
-  - Ensure Docker and Docker Compose are installed and running
-  - Try `docker-compose down -v` to clean up volumes and restart
+# 🚀 Installation
 
-## Contributing
+## Clone the Repository
 
-1. Create a new branch:
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
+```bash
+git clone https://github.com/TusharThakryan/NeuroVed-AI.git
+cd NeuroVed-AI
+```
 
-2. Make your changes and commit:
-   ```bash
-   git commit -m "Description of changes"
-   ```
+---
 
-3. Push to your branch:
-   ```bash
-   git push origin feature/your-feature-name
-   ```
+## Configure Environment Variables
 
-4. Create a Pull Request
+Create a `.env` file from the example:
 
-## License
+```bash
+cp .env.example .env
+```
 
-MIT
+Update the required API keys.
+
+---
+
+## Run the Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+## Run the Backend
+
+```bash
+cd backend
+
+python -m venv venv
+
+source venv/bin/activate
+# Windows
+# venv\Scripts\activate
+
+pip install -r requirements.txt
+
+flask run
+```
+
+---
+
+## Run the AI Doctor
+
+```bash
+cd Ai_Doctor
+
+python -m venv venv
+
+source venv/bin/activate
+
+pip install -r requirements.txt
+
+python run_gradio_server.py
+```
+
+---
+
+## Run the 3D Brain Viewer
+
+```bash
+cd backend/3d_segmentation_model
+
+npm install
+
+npm run dev
+```
+
+---
+
+# 🌐 Local Services
+
+| Service | URL |
+|----------|-----|
+| Frontend | http://localhost:3000 |
+| Backend API | http://localhost:5000 |
+| AI Doctor | http://localhost:7860 |
+| 3D Brain Viewer | http://localhost:3001 |
+
+---
+
+# 📁 Project Structure
+
+```
+NeuroVed-AI
+│
+├── frontend
+│   ├── src
+│   ├── components
+│   └── pages
+│
+├── backend
+│   ├── api
+│   ├── models
+│   └── 3d_segmentation_model
+│
+├── Ai_Doctor
+│   ├── Gradio
+│   ├── Voice AI
+│   └── Medical Assistant
+│
+├── README.md
+└── requirements.txt
+```
+
+---
+
+# 🔑 Environment Variables
+
+### Frontend
+
+```
+NEXT_PUBLIC_API_URL
+
+NEXT_PUBLIC_AI_SERVICE_URL
+
+NEXT_PUBLIC_3D_MODEL_URL
+
+CLERK KEYS
+```
+
+### AI Doctor
+
+```
+GROQ_API_KEY
+
+ELEVENLABS_API_KEY
+```
+
+---
+
+# 📸 Screenshots
+
+Add screenshots of:
+
+- Dashboard
+- AI Chat
+- 3D Brain Viewer
+- Voice Assistant
+- Login Page
+
+---
+
+# 🚧 Future Improvements
+
+- MRI Scan Upload
+- Disease Prediction Models
+- Electronic Health Records Integration
+- AI-generated Medical Reports
+- Multi-language Voice Assistant
+- Cloud Deployment
+- Doctor Appointment Module
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork this repository
+
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+# 👨‍💻 Developer
+
+**Tushar Thakryan**
+
+GitHub:
+https://github.com/TusharThakryan
+
+Repository:
+https://github.com/TusharThakryan/NeuroVed-AI
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
